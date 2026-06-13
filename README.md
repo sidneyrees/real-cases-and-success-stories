@@ -1,6 +1,10 @@
-# 📁 Success Stories & Real Cases
+# 🚀 Success Stories & Real Cases
 
 ![Status](https://img.shields.io/badge/Status-Live%20Case%20Studies-brightgreen) ![Total Projects](https://img.shields.io/badge/Total%20Projects-70%2B-blue) ![Featured](https://img.shields.io/badge/Featured%20Cases-4%20(and%20growing)-orange)
+
+This is my **living collection of real client engagements** — what the challenge was, how I solved it, and what results we achieved together.
+
+I believe the best way to show how I work is to **show how I've worked**. Every case here is real, with actual numbers and outcomes.
 
 ## Privacy Disclaimer
 
@@ -10,20 +14,12 @@
 >
 > *I take client confidentiality seriously. Always have, always will.*
 
----
-
-## What Is This Repository?
-
-This is my **living collection of real client engagements** — what the challenge was, how I solved it, and what results we achieved together.
-
-I believe the best way to show how I work is to **show how I've worked**. Every case here is real, with actual numbers and outcomes.
 
 ---
 
 ## Case Study #1: Emergency Migration & Data Recovery
 
-**Date:** 2024  
-**Role:** Fractional CTO / Migration Lead  
+**Role:** Fractional CTO / Fractional PM / Migration Lead  
 **Industry:** eCommerce / Retail
 
 ### The Challenge
@@ -59,7 +55,6 @@ I designed and executed an accelerated migration strategy focused on speed, data
 
 ## Case Study #2: Clothing Security Alarms Brand
 
-**Date:** 2023  
 **Role:** eCommerce & Marketing Consultant  
 **Industry:** Retail / Security Products
 
@@ -98,7 +93,6 @@ I conducted a full market and competitor analysis to identify opportunities:
 
 ## Case Study #3: Used Books Marketplace
 
-**Date:** 2023  
 **Role:** eCommerce & Automation Consultant  
 **Industry:** Retail / Used Books
 
@@ -134,15 +128,15 @@ I integrated Mercado Libre and rebuilt their inventory management workflow:
 
 ---
 
-## Case Study #4: Payment Processor for Hotels Across South America
+## Case Study #4: Payment Processor for Hotels Across Argentina
 
-**Date:** 2015 (MVP) → 2016 (Full Implementation) → Still running today (10+ years)  
-**Role:** Full Stack Developer / Integration Specialist  
-**Industry:** Hospitality / Payment Processing
+**Date:** From MVP to Full Implementation → Still running today (10+ years)  
+**Role:** Fractional CTO / Integration Specialist
+**Industry:** Payment Processing
 
 ### The Challenge
 
-The CTO of a company contacted me with a specific need: they wanted a **cheap, fast MVP** for a payment processing solution. Their initial requirement was simple — integrate Authorize.net.
+The CEO of a company contacted me with a specific need: they wanted a **cheap, fast MVP** for a payment processing solution. Their initial requirement was simple — integrate Authorize.net.
 
 But there was a catch: they needed it **yesterday**. Budget was tight. Timeline was shorter.
 
@@ -156,7 +150,7 @@ But there was a catch: they needed it **yesterday**. Budget was tight. Timeline 
 | Stripe integration (requested after first demo) | A few hours | Multiple gateway support |
 | MVP delivery | Same week | Approved and ready to test |
 
-The CTO saw the first integration working and immediately asked: *"Can you add Stripe too?"*
+The CEO saw the first integration working and immediately asked: *"Can you add Stripe too?"*
 
 **Piece of cake.** A few hours later, both gateways were working.
 
@@ -168,6 +162,7 @@ The MVP was approved. Over the following three months, I:
 - Added robust error handling and logging
 - Implemented reconciliation reporting
 - Scaled the architecture for multi-tenant use
+- Developed Wordpress plugin
 
 **Phase 3: Long-term Growth (10+ Years)**
 
@@ -177,8 +172,7 @@ The solution didn't just work — it **grew**.
 |-----------|--------|
 | Launch (2016) | First hotels onboarded |
 | Year 1-3 | Adoption across Argentina |
-| Year 4-6 | Expansion across South America |
-| Today (10+ years later) | Helping hotels across the continent charge their customers |
+| Today (10+ years later) | Helping hotels across the argentina charge their customers, in a secure and simple manner |
 
 ### The Results
 
@@ -252,10 +246,11 @@ I've delivered **70+ projects** over 21+ years. These case studies represent the
 
 ## Want More?
 
-- Emergency Migration Deep Dive -> https://github.com/sidneyrees/emergency-migration-recovery
-- Project Recovery Kit -> https://github.com/sidneyrees/project-recovery-kit
-- PMO Playbook -> https://github.com/sidneyrees/pmo-ecommerce-playbook
+- CTO / PMO eCommerce Playbook -> https://github.com/sidneyrees/pmo-ecommerce-playbook
 - Tech Radar -> https://github.com/sidneyrees/ecommerce-tech-radar
+- Success Stories & Real Cases -> https://github.com/sidneyrees/real-cases-and-success-stories
+- Automation & AI Agents for eCommerce -> https://github.com/sidneyrees/automation-agents-for-ecommerce
+- Project Recovery Kit -> https://github.com/sidneyrees/project-recovery-kit
 
 ---
 
@@ -268,18 +263,21 @@ If you're facing:
 - Need a fast MVP for a payment or integration project
 - A failing project that needs recovery
 
-**I can help. Let's talk.**
-
-📧 sidney@sidneyrees.com  
-🌐 https://www.sidneyrees.com/contact
-
 ---
-
-Sidney Rees
-Fractional CTO+PMO for eCommerce & Digital Businesses
 
 *Every case here is real. Every result is documented. I don't believe in hypotheticals.*
 
 *Names are omitted out of respect for client privacy. References available upon request.*
 
-*P.S. The payment processor in Case #4? I still use it for my own business. That's how much I trust it.*
+--- 
+
+## I can help. Let's talk.
+
+Sidney Rees - Fractional CTO+PMO for eCommerce & Digital Businesses
+
+🌐 https://www.sidneyrees.com
+
+💼 [LinkedIn](https://www.linkedin.com/in/sidneyrees)
+
+📫 Available for consulting opportunities
+
