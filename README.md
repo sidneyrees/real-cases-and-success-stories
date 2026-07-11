@@ -244,16 +244,6 @@ I've delivered **70+ projects** over 21+ years. These case studies represent the
 
 ---
 
-## Want More?
-
-- CTO / PMO eCommerce Playbook -> https://github.com/sidneyrees/pmo-ecommerce-playbook
-- Tech Radar -> https://github.com/sidneyrees/ecommerce-tech-radar
-- Success Stories & Real Cases -> https://github.com/sidneyrees/real-cases-and-success-stories
-- Automation & AI Agents for eCommerce -> https://github.com/sidneyrees/automation-agents-for-ecommerce
-- Project Recovery Kit -> https://github.com/sidneyrees/project-recovery-kit
-
----
-
 ## Have a Similar Challenge?
 
 If you're facing:
@@ -262,6 +252,18 @@ If you're facing:
 - Operational inefficiency hurting your margins
 - Need a fast MVP for a payment or integration project
 - A failing project that needs recovery
+
+**→ [Book a free 30-minute diagnostic call](https://www.sidneyrees.com/contact)** — let's talk about yours.
+
+<details>
+<summary>More resources</summary>
+
+- CTO / PMO eCommerce Playbook -> https://github.com/sidneyrees/pmo-ecommerce-playbook
+- Tech Radar -> https://github.com/sidneyrees/ecommerce-tech-radar
+- Automation & AI Agents for eCommerce -> https://github.com/sidneyrees/automation-agents-for-ecommerce
+- Project Recovery Kit -> https://github.com/sidneyrees/project-recovery-kit
+
+</details>
 
 ---
 
