@@ -279,7 +279,5 @@ Sidney Rees - Fractional CTO+PMO for eCommerce & Digital Businesses
 
 🌐 https://www.sidneyrees.com
 
-💼 [LinkedIn](https://www.linkedin.com/in/sidneyrees)
-
 📫 Available for consulting opportunities
 
