@@ -269,7 +269,9 @@ If you're facing:
 
 *Names are omitted out of respect for client privacy. References available upon request.*
 
---- 
+**Part of the Sidney Rees ecosystem** — 🟡 [Sidney Rees](https://sidneyrees.com) (strategy) · 🔵 [Sigma Reef](https://sigmareef.com) (e-commerce AI) · 🟢 [Cadence Ridge](https://cadenceridge.com) (SMB automation)
+
+---
 
 ## I can help. Let's talk.
 
